@@ -1,0 +1,95 @@
+```
+# Unity/MonoDevelop specific
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.meta
+csc.rsp
+.mdb
+.dbmdl
+.buildlogging.json
+.gitignore_user
+
+# Unity build outputs
+Build/
+Builds/
+Library/
+Logs/
+Temp/
+Obj/
+Intermediate/
+Packages/manifest.json
+Packages/packages-lock.json
+
+# Unity cache
+.cache/
+.vs/
+.vstemplatecache/
+
+# Runtime and editor logs
+output_log.txt
+Editor.log
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Packages
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Testing
+htmlcov/
+.tox/
+.nox/
+.coverage
+htmlcov/
+.installed.cfg
+.lib/
+.pytest_cache/
+.hypothesis/
+```
