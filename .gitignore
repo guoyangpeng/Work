@@ -1,0 +1,1 @@
+Nothing should be ignored in this case, as the changes consist only of source code files (.shader, .cs) and a documentation file (.md), with no build artifacts, dependencies, or temporary files present.
